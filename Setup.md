@@ -35,15 +35,16 @@
 
   <img width="760" alt="copy-public-r2-url" src="https://github.com/user-attachments/assets/2577beb7-6a37-4b37-b7a2-62d5476573e9">
 
-5. `touch .env.local` でenvファイルを作り、1行目にコピーしたURLを `NEXT_PUBLIC_EXPORT_URL=` に続けて入力する
+5. `touch .env.local` でenvファイルを作り、1行目にコピーしたURLを `NEXT_PUBLIC_EXPORT_URL=` に続けてペーストする
 
   <img width="677" alt="set-env" src="https://github.com/user-attachments/assets/401c7a5f-ead4-4198-b3d6-6109149f3bdc">
 
 
 ## 5. Cloudflare Pagesにデプロイする
-1. `wrangler.toml` の2行目 `name = "imgin"` を任意の名前に変更する 例） `name = "imgin-hogehoge"` ※他者と被らない名称をつけてください
-2. `npm run deploy` を実行して一旦Cloudflare Pagesにデプロイする
-3. 初めてのデプロイ時にCloudflare Pages側にプロジェクトを作成するか聞かれるので `Create a new project` を選択する。productionに使用するブランチ名を聞かれるのでそのままEnter
-
+1. `wrangler.toml` の2行目 `name = "imgin"` を任意の名前に変更する 例） `name = "imgin-hogehoge"` ※他者と被らない名称をつけること
+2. `npm run deploy` を実行してCloudflare Pagesにデプロイする
+3. 初回のデプロイ時Cloudflare側に該当のプロジェクトを作成するか確認されるので `Create a new project` を選択する。productionに使用するブランチ名を聞かれるのでそのままEnter
+4. 初回のデプロイ時に本番環境として扱うgitブランチを聞かれるのでそのままEnter
+5. デプロイに成功するとページのURLが出力されるのでブラウザで開いてみる ※DNS設定が反映されるまでしばらく待つ
 
 
