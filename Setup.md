@@ -49,3 +49,4 @@
 
   <img width="587" alt="cloudflare-pages-deploy" src="https://github.com/user-attachments/assets/7b2e12dd-0425-4817-8800-c084d8aee7de">
 
+6. デプロイが完了すると `<プロジェクト名>.pages.dev` で IMGin が使えるようになる
