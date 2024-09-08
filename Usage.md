@@ -25,4 +25,4 @@
 3. 変換が完了するとvideoとjsonのURLが表示されます
 4. このURLは [imgin-vrc](https://github.com/halmakey/imgin-vrc) で使用します
 
-![image](https://github.com/user-attachments/assets/84ae22fb-c845-420b-91b9-d1955d42ef74)
+<img width="625" alt="image" src="https://github.com/user-attachments/assets/3413a210-f82e-42a5-8494-512a83840a36">
