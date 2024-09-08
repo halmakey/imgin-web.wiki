@@ -11,8 +11,10 @@
 ## 3. Cloudflare上にD1データベースを作る
 
 1. `npx wrangler d1 create imgin-db` を実行してD1データベースを作成する
-2. 作成に成功すると `database_id=*****...` を含むwranglerの設定が出力されるのでこれをコピーして
-3. `wrangler.toml` の同様の記述箇所 (11-14行目) を上書きする
+2. 作成に成功すると `database_id=*****...` を含むwranglerの設定が出力されるのでこれをコピーする
+3. `wrangler.toml` の同様の記述箇所 (11-14行目) にペーストする
+<img width="764" alt="d1-copy-paste" src="https://github.com/user-attachments/assets/eef05a94-916a-4b9e-a84e-1fcef5e25632">
+
 
 ## 4. Cloduflare上にR2バケットを作る
 1. `npx wrangler r2 bucket create` を実行してR2バケットを作成する
