@@ -1,2 +1,3 @@
 # imgin-web
 
+- [Setup](./setup)
