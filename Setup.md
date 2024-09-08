@@ -34,7 +34,7 @@
 
 5. `touch .env.local` でenvファイルを作り、1行目にコピーしたURLを `NEXT_PUBLIC_EXPORT_URL=` に続けて入力する
 
-  <img width="677" alt="image" src="https://github.com/user-attachments/assets/3f37e437-2857-4bc1-a1aa-a8f4386d2a7f">
+<img width="677" alt="set-env" src="https://github.com/user-attachments/assets/401c7a5f-ead4-4198-b3d6-6109149f3bdc">
 
 ## 5. Cloudflare Pagesにデプロイする
 1. `wrangler.toml` の2行目 `name = "imgin"` を任意の名前に変更する 例） `name = "imgin-hogehoge"`
