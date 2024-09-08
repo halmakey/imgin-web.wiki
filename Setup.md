@@ -53,11 +53,3 @@
 
 6. デプロイが完了すると `https://<プロジェクト名>.pages.dev` で IMGin が使えるようになる
 
-
-## 6. パスワードを設定する
-
-1. `npm run generate:password` を実行するとパスワードが生成され、 `.env.local` に `AUTH_USER_PASSWORD` として書き込まれる
-2. `.env.local` を開いて `AUTH_USER_PASSWORD` をコピーしておく
-3. `npx wrangler secret put AUTH_USER_PASSWORD` を実行する
-4. 2.でコピーしたシークレットの値をペーストして入力する
-
