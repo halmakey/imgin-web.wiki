@@ -1,3 +1,3 @@
 # imgin-web
 
-- [Setup](./setup)
+- [セットアップ手順](./Setup)
