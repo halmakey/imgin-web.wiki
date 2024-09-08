@@ -13,7 +13,8 @@
 1. `npx wrangler d1 create imgin-db` を実行してD1データベースを作成する
 2. 作成に成功すると `database_id=*****...` を含むwranglerの設定が出力されるのでこれをコピーする
 3. `wrangler.toml` の同様の記述箇所 (11-14行目) にペーストする
-<img width="764" alt="d1-copy-paste" src="https://github.com/user-attachments/assets/eef05a94-916a-4b9e-a84e-1fcef5e25632">
+
+  <img width="764" alt="d1-copy-paste" src="https://github.com/user-attachments/assets/eef05a94-916a-4b9e-a84e-1fcef5e25632">
 
 
 ## 4. Cloduflare上にR2バケットを作る
@@ -34,7 +35,8 @@
 
 5. `touch .env.local` でenvファイルを作り、1行目にコピーしたURLを `NEXT_PUBLIC_EXPORT_URL=` に続けて入力する
 
-<img width="677" alt="set-env" src="https://github.com/user-attachments/assets/401c7a5f-ead4-4198-b3d6-6109149f3bdc">
+  <img width="677" alt="set-env" src="https://github.com/user-attachments/assets/401c7a5f-ead4-4198-b3d6-6109149f3bdc">
+
 
 ## 5. Cloudflare Pagesにデプロイする
 1. `wrangler.toml` の2行目 `name = "imgin"` を任意の名前に変更する 例） `name = "imgin-hogehoge"`
