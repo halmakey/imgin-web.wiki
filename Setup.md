@@ -17,7 +17,7 @@
 
 
 ## 4. Cloduflare上にR2バケットを作る
-1. `npx wrangler r2 bucket create` を実行してR2バケットを作成する
+1. `npx wrangler r2 bucket create imgin-data` を実行してR2バケットを作成する
 2. ブラウザで [Cloudflare Dashboard](https://dash.cloudflare.com/login) を開き、ログインして作成したバケットの詳細ページを開く
 3. バケットのSettingsにてPublic Accessを有効化する
 4. `Public R2.dev Bucket URL` をコピーする
