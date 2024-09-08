@@ -47,4 +47,5 @@
 4. 初回のデプロイ時に本番環境として扱うgitブランチを聞かれるのでそのままEnter
 5. デプロイに成功するとページのURLが出力されるのでブラウザで開いてみる ※DNS設定が反映されるまで少し時間がかかる
 
+  <img width="587" alt="cloudflare-pages-deploy" src="https://github.com/user-attachments/assets/7b2e12dd-0425-4817-8800-c084d8aee7de">
 
