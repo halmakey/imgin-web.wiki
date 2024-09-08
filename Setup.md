@@ -41,7 +41,7 @@
 
 
 ## 5. Cloudflare Pagesにデプロイする
-1. `wrangler.toml` の2行目 `name = "imgin"` を任意の名前に変更する 例） `name = "imgin-hogehoge"` ※他者と被らない名称をつけること
+1. `wrangler.toml` のプロジェクト名（2行目 `name = "imgin"` の部分） を任意の名前に変更する 例） `name = "imgin-hogehoge"` ※他者と被らない名称をつけること
 2. `npm run deploy` を実行してCloudflare Pagesにデプロイする
 3. 初回のデプロイ時Cloudflare側に該当のプロジェクトを作成するか確認されるので `Create a new project` を選択する。productionに使用するブランチ名を聞かれるのでそのままEnter
 4. 初回のデプロイ時に本番環境として扱うgitブランチを聞かれるのでそのままEnter
