@@ -28,10 +28,13 @@
 
   <img width="775" alt="allow-r2-public-access" src="https://github.com/user-attachments/assets/6f13061a-9d6b-44a6-b930-48db998bd8c5">
 
-  これで外部からR2バケットにできるURLが発行されます。
+4. `Public R2.dev Bucket URL` が表示されるのでこれをコピーする
 
-4. `Public R2.dev Bucket URL` をコピーする
+  <img width="760" alt="copy-public-r2-url" src="https://github.com/user-attachments/assets/2577beb7-6a37-4b37-b7a2-62d5476573e9">
+
 5. `touch .env.local` でenvファイルを作り、1行目にコピーしたURLを `NEXT_PUBLIC_EXPORT_URL=` に続けて入力する
+
+  <img width="677" alt="image" src="https://github.com/user-attachments/assets/3f37e437-2857-4bc1-a1aa-a8f4386d2a7f">
 
 ## 5. Cloudflare Pagesにデプロイする
 1. `wrangler.toml` の2行目 `name = "imgin"` を任意の名前に変更する 例） `name = "imgin-hogehoge"`
