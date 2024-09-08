@@ -16,6 +16,8 @@
 
   <img width="764" alt="d1-copy-paste" src="https://github.com/user-attachments/assets/eef05a94-916a-4b9e-a84e-1fcef5e25632">
 
+4. `npm run migrate:local` でローカル環境のDBでマイグレーションを実行する ※マイグレーションを行うか確認されるのでyキーで処理を最後まで進める
+5. `npm run migrate:remote` でリモート環境のDBでもマイグレーションを実行する ※マイグレーションを行うか確認されるのでyキーで処理を最後まで進める
 
 ## 4. Cloduflare上にR2バケットを作る
 1. `npx wrangler r2 bucket create imgin-data` を実行してR2バケットを作成する
