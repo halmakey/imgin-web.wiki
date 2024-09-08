@@ -21,4 +21,8 @@
 アップロードした画像をVRChatに配信可能な状態に変換します。
 
 1. 変換するボタンを押下します
-2. 
+2. プログレスバーが表示されるのでしばらく待ちます
+3. 変換が完了するとvideoとjsonのURLが表示されます
+4. このURLは [imgin-vrc](https://github.com/halmakey/imgin-vrc) で使用します
+
+![image](https://github.com/user-attachments/assets/84ae22fb-c845-420b-91b9-d1955d42ef74)
