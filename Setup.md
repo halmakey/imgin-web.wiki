@@ -20,6 +20,7 @@
 5. `npm run migrate:remote` でリモート環境のDBでもマイグレーションを実行する ※マイグレーションを行うか確認されるのでyキーで処理を最後まで進める
 
 ## 4. Cloduflare上にR2バケットを作る
+
 1. `npx wrangler r2 bucket create imgin-data` を実行してR2バケットを作成する
 2. ブラウザで [Cloudflare Dashboard](https://dash.cloudflare.com/login) を開き、ログインして作成したバケットの詳細ページを開く
 
@@ -41,6 +42,7 @@
 
 
 ## 5. Cloudflare Pagesにデプロイする
+
 1. `wrangler.toml` のプロジェクト名（2行目 `name = "imgin"` の部分） を他者と被らない任意の名前に変更する 例） `name = "imgin-hogehoge"`
 2. `npm run deploy` を実行してCloudflare Pagesにデプロイする
 3. 初回のデプロイ時Cloudflare側に該当のプロジェクトを作成するか確認されるので `Create a new project` を選択する。productionに使用するブランチ名を聞かれるのでそのままEnter
@@ -50,3 +52,10 @@
   <img width="587" alt="cloudflare-pages-deploy" src="https://github.com/user-attachments/assets/7b2e12dd-0425-4817-8800-c084d8aee7de">
 
 6. デプロイが完了すると `https://<プロジェクト名>.pages.dev` で IMGin が使えるようになる
+
+
+## 6. パスワードを設定する
+
+1. `npm run generate:password` を実行するとパスワードが生成され、 `.env.local` に `AUTH_USER_PASSWORD` として書き込まれる
+2. `.env.local` を開いて `AUTH_USER_PASSWORD` をコピーしておく
+
