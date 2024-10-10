@@ -1,6 +1,8 @@
 ## 1. ローカル環境で実行できるようにする
 
-1. ローカル環境に Node.js 20 をインストールしておく
+> Windows環境の場合は [WSL2](https://learn.microsoft.com/ja-jp/windows/wsl/install) を使ってください
+
+1. WSL2環境に Node.js 20 をインストールしておく
 2. 本リポジトリを `git clone` する
 3. `npm install` で依存パッケージをインストールする
 
